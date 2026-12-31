@@ -1,0 +1,124 @@
+/* CSS bản in A5 dựng từ bản web. Nạp SAU CSS của sổ (tool đã gỡ @media theo bề rộng, nền tối, in). */
+@page { size: 148mm 210mm; margin: 10mm 9mm 13mm 9mm; }
+@page bia { margin: 0; }
+html { font-size: 16px !important; background: #fff !important; scroll-padding: 0; }
+body { margin: 0 !important; padding: 0 !important; background: #fff !important; color: #1b2430; overflow: visible !important;
+  font-family: Inter, "DejaVu Sans", sans-serif !important; font-variant-ligatures: no-contextual; display: block !important;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+* { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; animation: none !important; transition: none !important; }
+h1, h2, h3, h4, h5, summary, b, p, td, th, li { font-family: inherit !important; }
+
+/* ---------- bìa ---------- */
+.pr-bia { page: bia; width: 148mm; height: 210mm; background: var(--bia, #16324f); color: #fff; position: relative; overflow: hidden; break-after: page; }
+.pr-bia .pr-in { position: absolute; inset: 16mm 14mm 14mm 14mm; }
+.pr-bia .pr-chip { display: inline-flex; background: #fffdf8; border-radius: 4mm; padding: 4mm; }
+.pr-bia .pr-chip img, .pr-bia .pr-chip svg { width: 24mm; height: 24mm; display: block; }
+.pr-bia .tg { margin: 9mm 0 2mm; font-size: 12pt; font-weight: 600; opacity: .92; }
+.pr-bia h1 { margin: 0; font-size: 29pt; line-height: 1.12; font-weight: 800; color: #fff; text-wrap: balance; letter-spacing: -.01em; }
+.pr-bia .mt { margin: 6mm 0 0; font-size: 10.5pt; line-height: 1.5; opacity: .93; max-width: 112mm; }
+.pr-bia svg.ecg { position: absolute; left: 0; bottom: 58mm; width: 148mm; height: 22mm; opacity: .75; }
+.pr-bia .ch { position: absolute; left: 0; right: 0; bottom: 0; border-top: .3mm solid rgba(255,255,255,.35); padding-top: 4mm; font-size: 9pt; line-height: 1.55; }
+.pr-bia .ch p { margin: 0 0 1.4mm; }
+.pr-bia .ch b { font-weight: 700; }
+.pr-bia a { color: #fff; }
+
+/* ---------- mục lục ---------- */
+.pr-ml { page: dau; break-after: page; }
+.pr-ml > h1 { font-size: 17pt; margin: 0 0 4mm; color: #16324f; font-weight: 800; }
+.pr-ml .nhom { break-inside: auto; margin: 0 0 3.2mm; }
+.pr-ml .tn { display: flex; align-items: center; gap: 2mm; font-weight: 800; font-size: 9.5pt; color: var(--c); margin: 0 0 .8mm; break-after: avoid; text-decoration: none; }
+.pr-ml .tn i { font-style: normal; background: var(--c); color: #fff; border-radius: 1mm; min-width: 5mm; height: 5mm; display: inline-flex; align-items: center; justify-content: center; font-size: 8pt; padding: 0 1mm; flex: none; }
+.pr-ml .tn span { flex: 1; }
+.pr-ml a.d { display: flex; align-items: baseline; gap: 1.5mm; font-size: 8.6pt; line-height: 1.36; color: #1b2430; text-decoration: none; padding: .35mm 0 .35mm 7mm; break-inside: avoid; }
+.pr-ml a.d:nth-child(2) { break-before: avoid; }
+.pr-ml a.d span { flex: 0 1 auto; }
+.pr-ml a.d u { flex: 1; border-bottom: .25mm dotted #9aa7b6; text-decoration: none; min-width: 4mm; }
+.pr-ml a.d b { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* ---------- thân ---------- */
+#pr { zoom: var(--pz, .74); }
+.pr-ch { display: block; break-before: page; }
+.pr-ch:first-child { break-before: auto; }
+.pr-bang { display: flex; align-items: center; gap: 12px; background: var(--c); color: #fff; border-radius: 8px; padding: 9px 14px; margin: 0 0 14px; font-weight: 800; font-size: 19px; line-height: 1.25; break-after: avoid; break-inside: avoid; }
+.pr-bang i { font-style: normal; background: rgba(255,255,255,.22); border-radius: 6px; padding: 2px 9px; }
+.pr-a { display: block !important; max-width: none !important; margin: 0 0 22px !important; padding: 0 !important; background: #fff !important; color: #1b2430; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; position: static !important; }
+.pr-a.vua { break-inside: avoid; }
+.pr-dau { break-inside: avoid; break-after: avoid; }
+.pr-dau > .crumb, .pr-dau > .k { margin: 0 0 2px !important; font-size: 13px !important; font-weight: 700; color: var(--c); }
+.pr-dau > h1, .pr-dau > h1.vt { margin: 0 0 10px !important; font-size: 23px !important; line-height: 1.25 !important; font-weight: 800 !important; color: var(--c) !important; border-bottom: 3px solid var(--c); padding: 5px 0 5px !important; break-after: avoid; break-inside: avoid; text-wrap: balance; max-width: none !important; }
+.pr-a .paper { background: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; zoom: 1 !important; margin: 0 !important; }
+.pr-a > :last-child, .pr-a .paper > :last-child { margin-bottom: 0 !important; }
+h2, h3, h4, h5, .lab, .sub, .gth, .grp, .pr-nh { break-after: avoid; break-inside: avoid; }
+.pr-a h3 { font-size: 17px; }
+.pr-a .lab, .pr-a h4 { break-after: avoid; }
+p, li, .num, .q, .fb, .stat { orphans: 2; widows: 2; }
+.giu, .pr-a tr, .pr-a .num, .pr-a .fb, .pr-a .stat, .pr-a figure, .pr-a svg, .pr-a img, .pr-a .lt, .pr-a .ld, .pr-a .abb > div { break-inside: avoid; }
+.pr-a thead { display: table-header-group; break-inside: avoid; break-after: avoid; }
+.pr-a .arr { break-after: avoid; break-before: avoid; }
+.srcline, .src, .pr-a p.small.muted { break-before: avoid; break-inside: avoid; }
+.pr-a .srcline, .pr-a p.src { margin-top: 8px; padding-top: 0; }
+.pr-a .scroll, .pr-a .tw, .pr-a .sx, .pr-a .axw { overflow: visible !important; }
+.pr-a table { max-width: 100%; width: 100%; border-collapse: collapse; min-width: 0 !important; }
+.pr-a td, .pr-a th { min-width: 0 !important; position: static !important; overflow-wrap: break-word; }
+.pr-a table.hep td, .pr-a table.hep th { padding-left: 3px !important; padding-right: 3px !important; }
+.pr-a table.hep2 td, .pr-a table.hep2 th { overflow-wrap: anywhere; }
+.pr-a table.nho { font-size: 12.8px !important; line-height: 1.3; }
+.pr-a table.t { font-size: 14.2px; line-height: 1.36; }
+.pr-a table.t th, .pr-a table.t td { padding: 5px 7px; }
+.pr-a sup, .pr-a .rf { line-height: 0 !important; }
+.pr-a a { overflow-wrap: break-word; }
+.pr-a .xt, .pr-a a.xt { white-space: nowrap; }
+.pr-a .grid2 { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.pr-a .grid2.mot { grid-template-columns: minmax(0,1fr) !important; }
+.pr-a img { max-width: 100%; height: auto; max-height: 170mm; }
+.pr-a svg.ecg-strip { min-width: 0 !important; }
+.pr-a svg.ecg-strip .tr { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+.pr-a .sweep, .pr-a .fgi { display: none !important; }
+.pr-a .cb { display: inline-block; width: 13px; height: 13px; border: 1.6px solid var(--c, #16324f); border-radius: 3px; vertical-align: -2px; margin-right: 1px; background: #fff; }
+.pr-a .cho { display: inline-block; min-width: 90px; border-bottom: 1px dotted #5b6675; height: 1em; }
+.pr-a .gc { border: 1px solid #d5dbe3; border-radius: 8px; margin: 8px 0; padding: 8px 12px; break-inside: avoid; }
+.pr-a .gc .gn { margin: 0 0 4px; break-after: avoid; font-size: 16px; }
+.pr-a .gc .gn span { color: #5b6675; font-size: 14px; }
+.pr-a .gc .gb { padding: 0; }
+.pr-web { margin: 4px 0 8px !important; padding: 8px 12px; border: 1px dashed var(--c, #16324f); border-radius: 8px; font-size: 14.5px; break-inside: avoid; }
+.pr-web a { font-weight: 700; color: #1f5fa8 !important; }
+.pr-a .rf a, .pr-a sup a { text-decoration: none !important; }
+.pr-a th a, .pr-a th sup, .pr-a th .rf a { color: #fff !important; }
+.pr-a .ref li, .pr-a .refs li { break-inside: avoid; overflow-wrap: anywhere; font-size: 13.2px; line-height: 1.4; }
+.pr-a .ref a, .pr-a .refs a { word-break: normal !important; overflow-wrap: anywhere; font-weight: 500; }
+
+/* sổ thần kinh */
+.pr-nr .bed, .pr-nr .warn, .pr-nr .note { padding: 9px 13px; margin: 9px 0; border-radius: 8px; font-size: 15.2px; }
+.pr-nr h3 { margin: 14px 0 5px; }
+.pr-nr table { font-size: 14.2px; line-height: 1.36; }
+.pr-nr th, .pr-nr td { padding: 5px 7px; }
+.pr-nr .flow i { break-after: avoid; break-before: avoid; }
+.pr-nr .flow > div { break-inside: avoid; }
+/* sổ nghiên cứu khoa học */
+.pr-ds .tm { margin: 0; }
+.pr-ds .vi { margin: -6px 0 6px; font-weight: 600; color: #5b6675; font-size: 15px; }
+.pr-ds .al { margin: 0 0 6px; font-size: 13px; color: #5b6675; }
+.pr-ds .mu { margin: 0 0 8px; }
+.pr-ds .mu > b { display: block; font-size: 13px; color: var(--c); break-after: avoid; }
+.pr-ds .mu p { margin: 0; white-space: pre-line; font-size: 15px; line-height: 1.45; }
+.pr-ds .mu.vd { border-left: 3px solid #e8c040; padding-left: 10px; }
+.pr-ds .mu.nh { background: #fdecea; border-left: 3px solid #b3261e; padding: 6px 10px; }
+.pr-ds .cau { display: grid; grid-template-columns: 34px 1fr; gap: 8px; padding: 8px 0; border-top: 1px solid #d5dbe3; break-inside: avoid; }
+.pr-ds .cau p { margin: 3px 0 0; font-size: 14.5px; }
+.pr-ds .cau .so { font-weight: 800; color: var(--c); }
+.pr-ds .cau .co { font-weight: 700; color: #b3261e; }
+/* sổ tim bẩm sinh */
+.pr-bs h3 { margin: 12px 0 5px; }
+.pr-bs p { margin-bottom: 7px; }
+
+/* chữ trên nền màu đặc */
+.pr-a .fb.fill .cls, .pr-a .fb.fill .pra, .pr-a .fb.fill .ex, .pr-a th .cls { color: #fff !important; border-color: #fff !important; background: transparent !important; }
+.pr-a .fb.fill a, .pr-a .fb.fill sup, .pr-a .fb.fill .muted { color: #fff !important; }
+
+.pr-ml.day a.d { font-size: 8pt; line-height: 1.24; padding-top: .25mm; padding-bottom: .25mm; }
+.pr-ml.day .nhom { margin-bottom: 2.4mm; }
+.pr-a .the { margin: 0 0 8px; }
+.pr-ds table.t th { background: var(--c); color: #fff; text-align: left; }
+.pr-ds table.t td { border-bottom: 1px solid #d5dbe3; vertical-align: top; }
+
+.pr-a .dinh { white-space: nowrap; }
